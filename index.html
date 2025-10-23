@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro de Fornecedor/Produto</title>
 
-    <!-- Fluig Style Guide e dependências (Bootstrap, jQuery) -->
+    
     <link href="https://style.fluig.com/css/fluig-style-guide.min.css" rel="stylesheet" type="text/css">
     <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
     <script src="https://style.fluig.com/js/fluig-style-guide.min.js"></script>
@@ -102,7 +102,7 @@
                     </div>
                     <div class="panel-body">
                         <div id="product-list">
-                            <!-- Produtos serão adicionados aqui dinamicamente -->
+                            
                         </div>
                         <button type="button" class="btn btn-primary" id="addProductBtn">Adicionar Produto</button>
                     </div>
@@ -115,7 +115,7 @@
                     </div>
                     <div class="panel-body">
                         <div id="attachment-list" class="list-group">
-                            <!-- Anexos serão listados aqui -->
+                            
                         </div>
                         
                         
@@ -134,7 +134,7 @@
     </div>
 
     <script>
-        // Usando o modo estrito do JavaScript para um código mais seguro
+        
         'use strict';
 
         // Aguarda o documento estar completamente carregado
@@ -306,7 +306,7 @@
                 URL.revokeObjectURL(url);
             });
 
-            // --- INICIALIZAÇÃO DA PÁGINA ---
+            
             addProduct();
             addProduct();
             addInitialAttachments();
@@ -378,7 +378,6 @@
                 setTimeout(() => {
                     loading.hide();
                     
-                    // JSON em uma nova aba ***
                     const jsonString = JSON.stringify(supplierData, null, 2);
                     const blob = new Blob([jsonString], { type: 'application/json' });
                     const url = URL.createObjectURL(blob);
@@ -392,4 +391,5 @@
         });
     </script>
 </body>
+
 </html>
